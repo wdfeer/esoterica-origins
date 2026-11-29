@@ -213,7 +213,7 @@ Divine Spirit that can purify anything.
 - Lunarian Hatred: You take 80% less damage from entities with Flawless.
 - No Armor: You cannot wear any armor.
 
-## Lunarian Princess
+## Eternal Princess
 Princess from the Lunar Capital capable of manipulating eternity and the instantaneous.
 
 - Pure Eternity: You have a time bar which recharges by 1 point every second, up to 60 points.
