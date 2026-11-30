@@ -1,6 +1,6 @@
 {
   "powers": [
-    "esoterica-origins:merlin/active_strength_aoe",
+    "esoterica-origins:merlin/strength_aoe",
     "esoterica-origins:merlin/consume_weakness",
     "esoterica-origins:lunasa/fragile_without_effect"
   ],
