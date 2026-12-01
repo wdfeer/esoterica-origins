@@ -1,6 +1,6 @@
 # Origins
 
-This origin list is for version 0.24.3 of esoterica-origins. It has been automatically generated from the origin/power names and descriptions.
+This origin list is for version 0.25.0-alpha of esoterica-origins. It has been automatically generated from the origin/power names and descriptions.
 
 ## Child of Miare
 Preserver of knowledge, fragile in body yet blessed with memory and utility.
@@ -440,6 +440,13 @@ Chinese martial artist capable of using qi.
 - Ranged Inability: You deal half as much damage with all projectiles.
 - Unrestrictive Garments: You can only wear leather armor.
 
+## Trumpeter Poltergeist
+Youkai musician capable of maniac mind manipulation.
+
+- Maniac Amplification: Activate once every 2 minutes to apply Strength for 30 seconds to other entities within 16 blocks.
+- Melancholy Consume: Activate every 15 seconds to remove Weakness from entities within 16 blocks, including yourself. You are healed by 1 heart for each affected entity.
+- Artistic Youkai: You have 2 fewer hearts if you aren't affected by Weakness or Strength.
+
 ## Lucky Cat
 Cat Youkai that brings good luck.
 
@@ -769,8 +776,7 @@ Playful fairy of light that draws power from the sun, capable of refracting ligh
 ## Mountain Lake God
 Mischievous and mysterious God capable of creating Earthliness.
 
-- Faith: You can gather up to 10 Faith Points.
-- Gather Faith: Every 8 seconds, gain 2 Faith if in water or 1 Faith.
+- Suwa Faith: You have a faith meter that regenerates by 1 every 3 seconds, up to 10 faith points.
 - Frog Blessing: You receive double healing from all sources and have passive regeneration that consumes 1 Faith every second.
 - Suwa Clear Water: While at 5 or more faith, gain Conduit Power.
 - Earth Fang: Your attack speed is increased by 20% with iron weapons.
