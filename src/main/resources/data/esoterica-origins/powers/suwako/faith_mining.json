@@ -1,0 +1,30 @@
+{
+  "name": "Terraforming",
+  "description": "Whilst you have faith, mining speed is doubled but every mined block has a 33% chance to consume 1 faith.",
+  "type": "origins:multiple",
+  "mining_speed": {
+    "type": "origins:modify_break_speed",
+    "modifier": {
+      "operation": "multiply_total",
+      "value": 1
+    },
+    "condition": {
+      "type": "origins:resource",
+      "resource": "esoterica-origins:suwako/faith_resource",
+      "comparison": ">",
+      "compare_to": 0
+    }
+  },
+  "faith_consume": {
+    "type": "origins:action_on_block_break",
+    "entity_action": {
+      "type": "origins:chance",
+      "chance": 0.33,
+      "action": {
+        "type": "origins:change_resource",
+        "resource": "esoterica-origins:suwako/faith_resource",
+        "change": -1
+      }
+    }
+  }
+}

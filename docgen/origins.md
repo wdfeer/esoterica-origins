@@ -777,6 +777,7 @@ Playful fairy of light that draws power from the sun, capable of refracting ligh
 Mischievous and mysterious God capable of creating Earthliness.
 
 - Suwa Faith: You have a faith meter that regenerates by 1 every 3 seconds, up to 10 faith points.
+- Terraforming: Whilst you have faith, mining speed is doubled but every mined block has a 33% chance to consume 1 faith.
 - Frog Blessing: While at 5 or more faith, you and players within 8 blocks gain Conduit Power.
 - Earth Fang: Your attack speed is increased by 20% with iron weapons.
 - Fins: Your underwater speed is increased.

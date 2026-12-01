@@ -1,6 +1,7 @@
 {
   "powers": [
     "esoterica-origins:suwako/faith",
+    "esoterica-origins:suwako/faith_mining",
     "esoterica-origins:suwako/faith_conduit",
     "esoterica-origins:suwako/iron_buff",
     "origins:swim_speed",
