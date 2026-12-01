@@ -780,7 +780,6 @@ Mischievous and mysterious God capable of creating Earthliness.
 - Terraforming: Whilst you have faith, mining speed is doubled but every mined block has a 33% chance to consume 1 faith.
 - Frog Blessing: While at 5 or more faith, you and players within 8 blocks gain Conduit Power.
 - Earth Fang: Your attack speed is increased by 20% with iron weapons.
-- Fins: Your underwater speed is increased.
 - Earthen Protection: You can only wear iron armor.
 - Earth God: You have 3 fewer hearts whilst not in the overworld.
 
