@@ -777,12 +777,11 @@ Playful fairy of light that draws power from the sun, capable of refracting ligh
 Mischievous and mysterious God capable of creating Earthliness.
 
 - Suwa Faith: You have a faith meter that regenerates by 1 every 3 seconds, up to 10 faith points.
-- Frog Blessing: You receive double healing from all sources and have passive regeneration that consumes 1 Faith every second.
-- Suwa Clear Water: While at 5 or more faith, gain Conduit Power.
+- Frog Blessing: While at 5 or more faith, you and players within 8 blocks gain Conduit Power.
 - Earth Fang: Your attack speed is increased by 20% with iron weapons.
 - Fins: Your underwater speed is increased.
-- Need for Mobility: You can not wear any heavy armor (armor with protection values higher than chainmail).
-- Fragile: You have 3 less hearts of health than humans.
+- Earthen Protection: You can only wear iron armor.
+- Earth God: You have 3 fewer hearts whilst not in the overworld.
 
 ## Earth Celestial
 Heavenly Celestial capable of manipulating earthly natural disasters.

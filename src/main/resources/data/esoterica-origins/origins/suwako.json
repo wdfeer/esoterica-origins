@@ -4,8 +4,8 @@
     "esoterica-origins:suwako/faith_conduit",
     "esoterica-origins:suwako/iron_buff",
     "origins:swim_speed",
-    "origins:light_armor",
-    "origins:fragile"
+    "esoterica-origins:suwako/only_iron_armor",
+    "esoterica-origins:suwako/fragile_outside_overworld"
   ],
   "icon": "minecraft:frogspawn",
   "impact": 3,

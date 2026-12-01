@@ -1,0 +1,15 @@
+{
+  "name": "Earth God",
+  "description": "You have 3 fewer hearts whilst not in the overworld.",
+  "type": "origins:conditioned_attribute",
+  "modifier": {
+    "attribute": "minecraft:generic.max_health",
+    "operation": "multiply_total",
+    "value": -0.3
+  },
+  "condition": {
+    "inverted": true,
+    "type": "origins:dimension",
+    "dimension": "minecraft:overworld"
+  }
+}

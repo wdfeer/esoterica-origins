@@ -1,0 +1,73 @@
+{
+  "name": "Earthen Protection",
+  "description": "You can only wear iron armor.",
+  "type": "origins:restrict_armor",
+  "head": {
+    "type": "origins:and",
+    "conditions": [
+      {
+        "type": "origins:armor_value",
+        "comparison": ">",
+        "compare_to": 0
+      },
+      {
+        "inverted": "true",
+        "type": "origins:ingredient",
+        "ingredient": {
+          "item": "minecraft:iron_helmet"
+        }
+      }
+    ]
+  },
+  "chest": {
+    "type": "origins:and",
+    "conditions": [
+      {
+        "type": "origins:armor_value",
+        "comparison": ">",
+        "compare_to": 0
+      },
+      {
+        "inverted": "true",
+        "type": "origins:ingredient",
+        "ingredient": {
+          "item": "minecraft:iron_chestplate"
+        }
+      }
+    ]
+  },
+  "legs": {
+    "type": "origins:and",
+    "conditions": [
+      {
+        "type": "origins:armor_value",
+        "comparison": ">",
+        "compare_to": 0
+      },
+      {
+        "inverted": "true",
+        "type": "origins:ingredient",
+        "ingredient": {
+          "item": "minecraft:iron_leggings"
+        }
+      }
+    ]
+  },
+  "feet": {
+    "type": "origins:and",
+    "conditions": [
+      {
+        "type": "origins:armor_value",
+        "comparison": ">",
+        "compare_to": 0
+      },
+      {
+        "inverted": "true",
+        "type": "origins:ingredient",
+        "ingredient": {
+          "item": "minecraft:iron_boots"
+        }
+      }
+    ]
+  }
+}
