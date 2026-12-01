@@ -1,6 +1,7 @@
 {
   "name": "Suwa Faith",
   "description": "You have a faith meter that regenerates by 1 every 3 seconds, up to 10 faith points.",
+  "type": "origins:multiple",
   "resource": {
     "type": "origins:resource",
     "min": 0,
