@@ -6,9 +6,7 @@
     "esoterica-origins:tengu/movespeed",
     "origins:fall_immunity",
     "esoterica-origins:tengu/workaholic_diet",
-    "origins:fresh_air",
-    "origins:no_shield",
-    "origins:light_armor"
+    "esoterica-origins:tengu/turtle_with_armor_or_shield"
   ],
   "icon": "minecraft:elytra",
   "impact": 3,

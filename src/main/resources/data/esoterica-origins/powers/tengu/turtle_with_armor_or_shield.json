@@ -1,0 +1,49 @@
+{
+  "name": "Need for Speed",
+  "description": "Whilst you have over 8 armor points: deal -25% damage and gain Slowness.",
+  "type": "origins:multiple",
+  "slowness": {
+    "type": "origins:stacking_status_effect",
+    "min_stacks": 0,
+    "max_stacks": 10,
+    "duration_per_stack": 10,
+    "effect": {
+      "effect": "minecraft:slowness",
+      "is_ambient": true,
+      "show_particles": false,
+      "show_icon": true
+    },
+    "condition": {
+      "type": "origins:attribute",
+      "attribute": "minecraft:generic.armor",
+      "comparison": ">",
+      "compare_to": 8
+    }
+  },
+  "melee": {
+    "type": "origins:modify_damage_dealt",
+    "modifier": {
+      "operation": "multiply_total",
+      "value": -0.25
+    },
+    "condition": {
+      "type": "origins:attribute",
+      "attribute": "minecraft:generic.armor",
+      "comparison": ">",
+      "compare_to": 8
+    }
+  },
+  "ranged": {
+    "type": "origins:modify_projectile_damage",
+    "modifier": {
+      "operation": "multiply_total",
+      "value": -0.25
+    },
+    "condition": {
+      "type": "origins:attribute",
+      "attribute": "minecraft:generic.armor",
+      "comparison": ">",
+      "compare_to": 8
+    }
+  }
+}

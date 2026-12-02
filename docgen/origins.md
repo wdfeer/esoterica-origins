@@ -38,9 +38,7 @@ Crow Tengu with evolved agility and aggressive reportage.
 - Quick on Feet: As a Tengu you move 10% faster.
 - Acrobatics: You never take fall damage, no matter from which height you fall.
 - Workaholic: You can only eat if you have Slowness or your food level is 10 or lower.
-- Fresh Air: When sleeping, your bed needs to be at an altitude of at least 86 blocks, so you can breathe fresh air.
-- Unwieldy: The way your hands are formed provide no way of holding a shield upright.
-- Need for Mobility: You can not wear any heavy armor (armor with protection values higher than chainmail).
+- Need for Speed: Whilst you have over 8 armor points: deal -25% damage and gain Slowness.
 
 ## Black Butterfly
 Natural fairy embodying dark spirits.
