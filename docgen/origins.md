@@ -445,6 +445,7 @@ Chinese martial artist capable of using qi.
 Youkai musician capable of maniac mind manipulation.
 
 - Maniac Amplification: Activate once every 2 minutes to apply Strength for 30 seconds to other entities within 16 blocks.
+- Maniac Imbuement: Once every 30 seconds, your next hit against a target with Strength will deal +6 damage.
 - Melancholy Consume: Activate every 15 seconds to remove Weakness from entities within 16 blocks, including yourself. Gain Strength for 60 seconds if there is an affected entity.
 - Artistic Youkai: You have 2 fewer hearts if you aren't affected by Weakness or Strength.
 
