@@ -16,7 +16,7 @@
     "type": "origins:action_over_time",
     "condition": {
       "type": "origins:power_active",
-      "power": "esoterica-origins:lunasa/weakness_aura"
+      "power": "esoterica-origins:lunasa/weakness_aura_toggle"
     },
     "entity_action": {
       "type": "origins:change_resource",
