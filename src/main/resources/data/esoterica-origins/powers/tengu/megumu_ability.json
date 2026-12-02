@@ -17,7 +17,7 @@
     "entity_action": {
       "type": "origins:change_resource",
       "resource": "*:*_timer",
-      "change": 10
+      "change": 1
     },
     "condition": {
       "type": "origins:and",
