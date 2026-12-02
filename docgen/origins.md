@@ -425,7 +425,7 @@ A cunning Great Tengu that can manipulate the starry sky.
 - Glamorous Starlight: Build up charge slowly whilst exposed to the clear night sky. Activate to gain Regeneration, Resistance and Absorption III for 5 minutes.
 - Quick on Feet: As a Tengu you move 10% faster.
 - Acrobatics: You never take fall damage, no matter from which height you fall.
-- Trouble Attractor: You have a 3% chance to gain Bad Omen for 20 minutes every minute.
+- Trouble Attractor: You have a 1% chance to gain Bad Omen for 20 minutes every minute.
 - Unwieldy: The way your hands are formed provide no way of holding a shield upright.
 - No Armor: You cannot wear any armor.
 

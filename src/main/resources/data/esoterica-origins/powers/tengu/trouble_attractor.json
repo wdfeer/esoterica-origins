@@ -1,6 +1,6 @@
 {
   "name": "Trouble Attractor",
-  "description": "You have a 3% chance to gain Bad Omen for 20 minutes every minute.",
+  "description": "You have a 1% chance to gain Bad Omen for 20 minutes every minute.",
   "type": "origins:action_over_time",
   "entity_action": {
     "type": "origins:chance",
@@ -13,7 +13,7 @@
         "is_ambient": true
       }
     },
-    "chance": 0.03
+    "chance": 0.01
   },
   "interval": 1200
 }
