@@ -1,6 +1,6 @@
 {
   "name": "Melancholy Consume",
-  "description": "Activate every 15 seconds to remove Weakness from entities within 16 blocks, including yourself. You are healed by 1 heart for each affected entity.",
+  "description": "Activate every 15 seconds to remove Weakness from entities within 16 blocks, including yourself. Gain Strength for 60 seconds if there is an affected entity.",
   "type": "origins:active_self",
   "key": {
     "key": "key.origins.secondary_active"
@@ -21,8 +21,13 @@
         {
           "type": "origins:actor_action",
           "action": {
-            "type": "origins:heal",
-            "amount": 2
+            "type": "origins:apply_effect",
+            "effect": {
+              "effect": "minecraft:strength",
+              "duration": 600,
+              "amplifier": 0,
+              "show_particles": false
+            }
           }
         },
         {
