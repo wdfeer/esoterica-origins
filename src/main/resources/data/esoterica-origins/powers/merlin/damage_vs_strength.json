@@ -16,7 +16,7 @@
     "self_condition": {
       "type": "origins:resource",
       "resource": "*:*_cooldown",
-      "comparison": "==",
+      "comparison": "!=",
       "compare_to": 0
     },
     "target_condition": {
@@ -37,7 +37,7 @@
     "self_condition": {
       "type": "origins:resource",
       "resource": "*:*_cooldown",
-      "comparison": "==",
+      "comparison": "!=",
       "compare_to": 0
     },
     "target_condition": {
