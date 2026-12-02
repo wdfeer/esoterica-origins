@@ -30,7 +30,7 @@ Holy guardian beast.
 - Ranged Inability: You deal half as much damage with all projectiles.
 
 ## Wind God Girl
-Crow Tengu with evolved evasive techniques.
+Crow Tengu with evolved agility and aggressive reportage.
 
 - Wind God's Power: Every 10 seconds, upon taking damage, gain Graze I for 60 seconds.
 - Winged: You have Elytra wings without needing to equip any.
