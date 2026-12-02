@@ -1,0 +1,16 @@
+{
+  "name": "Uninterrupted Melancholy",
+  "description": "Damage taken from entities with Weakness is further reduced by 1.",
+  "type": "origins:modify_damage_taken",
+  "modifier": {
+    "operation": "addition",
+    "value": -1
+  },
+  "bientity_condition": {
+    "type": "origins:actor_condition",
+    "condition": {
+      "type": "origins:status_effect",
+      "effect": "minecraft:weakness"
+    }
+  }
+}
