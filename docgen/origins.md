@@ -365,8 +365,8 @@ Fast and nimble rabbit from the Lunar Capital.
 Youkai musician capable of melancholic mind manipulation.
 
 - Sad Violin: When toggled on, entities within 16 blocks including yourself are affected by Weakness.
-- Maniac Consume: Activate every 15 seconds to remove Strength from entities within 16 blocks, including yourself. You are healed by 1 heart for each affected entity.
 - Uninterrupted Melancholy: Damage taken from entities with Weakness is further reduced by 1.
+- Maniac Consume: Every 15 seconds of "Sad Violin", Strength is removed from entities within 16 blocks, including yourself.
 - Artistic Youkai: You have 2 fewer hearts if you aren't affected by Weakness or Strength.
 
 ## Bake-danuki
