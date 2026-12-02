@@ -3,6 +3,7 @@
 This origin list is for version 0.25.0-alpha of esoterica-origins. It has been automatically generated from the origin/power names and descriptions.
 
 ## Child of Miare
+
 Preserver of knowledge, fragile in body yet blessed with memory and utility.
 
 - Transmigration of Hieda: You keep items and experience on death.
@@ -11,6 +12,7 @@ Preserver of knowledge, fragile in body yet blessed with memory and utility.
 - Diminishing Lifespan: Lose 1 heart permanently and prevent death every 60 minutes, up to 5 hearts.
 
 ## Demonlight Youkai
+
 Youkai magician capable of demonic light manipulation.
 
 - Devilry Light Ray: Every 30 seconds, activate to shoot a laser that deals 8 magic damage and applies Wither for 10 seconds to the target creature within 32 blocks.
@@ -21,6 +23,7 @@ Youkai magician capable of demonic light manipulation.
 - Weak: Melee damage dealt is halved.
 
 ## Komainu
+
 Holy guardian beast.
 
 - Intruder Detection: When toggled on, entities within 25 blocks glow.
@@ -30,6 +33,7 @@ Holy guardian beast.
 - Ranged Inability: You deal half as much damage with all projectiles.
 
 ## Wind God Girl
+
 Crow Tengu with evolved agility and aggressive reportage.
 
 - Wind God's Power: Every 10 seconds, upon taking damage, gain Graze I for 60 seconds.
@@ -41,6 +45,7 @@ Crow Tengu with evolved agility and aggressive reportage.
 - Need for Speed: Whilst you have over 8 armor points: deal -25% damage and gain Slowness.
 
 ## Black Butterfly
+
 Natural fairy embodying dark spirits.
 
 - Stage Enemy: Upon choosing this origin and upon respawn, gain 14 Absorption hearts for an hour.
@@ -50,6 +55,7 @@ Natural fairy embodying dark spirits.
 - Small Threat: You only have 6 hearts.
 
 ## Dharmic Magician
+
 Buddhist priest skilled in youkai arts and body-enhancing magic.
 
 - Channeling Strength: Activate to gain Strength for 30 seconds every minute.
@@ -60,6 +66,7 @@ Buddhist priest skilled in youkai arts and body-enhancing magic.
 - No Armor: You cannot wear any armor.
 
 ## Marketplace God
+
 God who governs the act of trading.
 
 - Asylum of Danmaku: Every 15 seconds, next projectile deals double damage.
@@ -70,6 +77,7 @@ God who governs the act of trading.
 - Need for Mobility: You can not wear any heavy armor (armor with protection values higher than chainmail).
 
 ## Ice Fairy
+
 Playful spirit of nature that draws energy from flowers and has power over cold.
 
 - Frost Armor: When near snow or ice blocks, gain 10 Armor and Resistance for 20 seconds.
@@ -81,6 +89,7 @@ Playful spirit of nature that draws energy from flowers and has power over cold.
 - Fire Vulnerability: You take 50% more damage from fire.
 
 ## Lunatic Fairy
+
 Hell Fairy capable of making others lose sanity.
 
 - Berserk Lifeforce: Every 90 seconds, activate to apply Strength and Regeneration for 30 seconds to entities within 32 blocks in line of sight, including yourself. Sneaking players gain Speed and Resistance instead.
@@ -90,6 +99,7 @@ Hell Fairy capable of making others lose sanity.
 - Child of Hell: Whilst not in the nether, reduce armor by 80%.
 
 ## Crow Tengu
+
 Highly mobile flying youkai.
 
 - Winged: You have Elytra wings without needing to equip any.
@@ -102,6 +112,7 @@ Highly mobile flying youkai.
 - Need for Mobility: You can not wear any heavy armor (armor with protection values higher than chainmail).
 
 ## Dream Lord
+
 Master of Dreams but vulnerable in material space.
 
 - Creative Flight: Can fly as if in Creative Mode.
@@ -114,6 +125,7 @@ Master of Dreams but vulnerable in material space.
 - End Vulnerability: You take double damage from end creatures.
 
 ## Lunarian Sage
+
 An enlightened being from the Moon, master of alchemy and purity.
 
 - Flawless: You cannot take more than 1 damage at once.
@@ -125,6 +137,7 @@ An enlightened being from the Moon, master of alchemy and purity.
 - No Armor: You cannot wear any armor.
 
 ## Destruction Vampire
+
 An evolved vampire with devastating powers.
 
 - Smash the Eye: You deal double melee damage to entities with full health.
@@ -137,6 +150,7 @@ An evolved vampire with devastating powers.
 - Starving Sunlight: You get hungry after being in daylight.
 
 ## Flower Fairy
+
 Playful spirit of nature that draws power from flowers.
 
 - Flower Energy: Whilst near flowers, regenerate health passively and gain strength for 15 seconds.
@@ -147,6 +161,7 @@ Playful spirit of nature that draws power from flowers.
 - Cold Weakness: You gain Weakness in cold biomes.
 
 ## Taoist Soothsayer
+
 Shikaisen capable of divination and manipulating the flow of qi.
 
 - Feng shui manipulation: Every 30 seconds gain an effect for 30 seconds: Fire Resistance in the nether, Dolphin's Grace in water, Speed otherwise.
@@ -156,6 +171,7 @@ Shikaisen capable of divination and manipulating the flow of qi.
 - Antique Wear: You can only wear leather armor, but it provides 2x armor points.
 
 ## Lord of Hell
+
 Goddess of Hell, physically and offensively strong.
 
 - Fist of the Goddess: Deal 9 extra damage with your bare fist at 1 attack speed.
@@ -168,6 +184,7 @@ Goddess of Hell, physically and offensively strong.
 - No Armor: You cannot wear any armor.
 
 ## Misfortune God
+
 God capable of gathering and recycling misfortune.
 
 - Conservation of Misfortune: You have a misfortune meter that resets to the middle by 1% of the bar every second.
@@ -178,6 +195,7 @@ God capable of gathering and recycling misfortune.
 - Fate Imbalance: Whilst the misfortune bar is not exactly in the middle, you take +1 damage from all sources.
 
 ## Nyuudou User
+
 Buddhist monk capable of summoning an enlightened spirit.
 
 - Divine Fist: Every 6 seconds, your next melee or ranged attack deals additional 5 area damage.
@@ -187,6 +205,7 @@ Buddhist monk capable of summoning an enlightened spirit.
 - Nun Attire: You can only wear leather armor.
 
 ## Oarfish Youkai
+
 Laid-back youkai who is a messenger of the Dragon Palace.
 
 - Orsted's Powers: Activate to summon lightning at the target location. Cooldown: 60 seconds.
@@ -196,6 +215,7 @@ Laid-back youkai who is a messenger of the Dragon Palace.
 - Need for Mobility: You can not wear any heavy armor (armor with protection values higher than chainmail).
 
 ## Pestilence God
+
 God who governs financial ruin, bringing misfortune.
 
 - Brainwashing: Melee hits apply Saturation on the victim for 15 seconds.
@@ -203,6 +223,7 @@ God who governs financial ruin, bringing misfortune.
 - Weak: Melee damage dealt is halved.
 
 ## Pure Fox
+
 Divine Spirit that can purify anything.
 
 - Pure Furies: After dealing damage 9 times, deal triple damage on your next hit and gain Resistance IV for 5 seconds.
@@ -212,6 +233,7 @@ Divine Spirit that can purify anything.
 - No Armor: You cannot wear any armor.
 
 ## Eternal Princess
+
 Princess from the Lunar Capital capable of manipulating eternity and the instantaneous.
 
 - Pure Eternity: You have a time bar which recharges by 1 point every second, up to 60 points.
@@ -223,6 +245,7 @@ Princess from the Lunar Capital capable of manipulating eternity and the instant
 - No Armor: You cannot wear any armor.
 
 ## Wind God
+
 Divine Spirit proficient at marketing schemes to gather more faith.
 
 - Faith: You can gather up to 20 Faith Points.
@@ -234,6 +257,7 @@ Divine Spirit proficient at marketing schemes to gather more faith.
 - Takeminakata Contact: You can only wear a chestplate.
 
 ## Kappa
+
 Technologically advanced amphibian youkai.
 
 - Optical Camouflage: Gain Invisibility and Resistance II for 30 seconds upon activation, every 90 seconds.
@@ -243,6 +267,7 @@ Technologically advanced amphibian youkai.
 - Fragile: You have 3 less hearts of health than humans.
 
 ## Kedama
+
 Hairball-looking spirits of nature.
 
 - Fluffy: You gain Absorption for 10 seconds after taking damage every 5 seconds.
@@ -251,6 +276,7 @@ Hairball-looking spirits of nature.
 - Burnable: You take double damage from fire.
 
 ## Creation Goddess
+
 Pacifist Goddess of creation.
 
 - Divine Crafter: Activate to open a crafting table.
@@ -260,6 +286,7 @@ Pacifist Goddess of creation.
 - Pacifist: You cannot deal damage.
 
 ## Were-hakutaku
+
 Being capable of erasing and creating history and transforming into a hakutaku.
 
 - Teacher's Dedication: Gain Haste when standing still in human form.
@@ -268,6 +295,7 @@ Being capable of erasing and creating history and transforming into a hakutaku.
 - Post-Transformation Sickness: Gain Weakness for 20 minutes and Hunger for 1 minute after exiting Hakutaku form.
 
 ## Little Devil
+
 Youkai Magician serving as a Library Assistant.
 
 - Life Drain: Activate every 60 seconds to fire a beam, dealing 8 damage to the target within 16 blocks whilst healing you by 2 hearts.
@@ -278,6 +306,7 @@ Youkai Magician serving as a Library Assistant.
 - Fragile: You have 3 less hearts of health than humans.
 
 ## Unconscious Youkai
+
 A satori with a sealed third eye, capable of manipulating the unconscious. 
 
 - Mentally Unstable: Performing certain actions charges one of the mental states. Once charged, deactivate other mental states and gain a buff for 60 seconds while active.
@@ -287,12 +316,14 @@ A satori with a sealed third eye, capable of manipulating the unconscious.
 - Fragile: You have 3 less hearts of health than humans.
 
 ## Demon Librarian
+
 A human capable of reading youkai grimoires.
 
 - Hidden Texts: Right Click with an Enchanted Book to consume it and gain Resistance, Saturation, Haste or Slowness for 10 minutes.
 - Fragile: You take 15% more fall damage.
 
 ## Yamabiko
+
 Youkai embodying mountain echos and capable of sound manipulation.
 
 - Mountain Resonance: You move 15% faster and gain Jump Boost in mountainous biomes.
@@ -301,6 +332,7 @@ Youkai embodying mountain echos and capable of sound manipulation.
 - Fragile Body: You have 2 fewer hearts.
 
 ## Butterfly Fairy
+
 A Fairy of nature capable of spreading scales.
 
 - Holy Scale Powder: Activate to create large poison cloud with a radius of 8 blocks for 15 seconds. Cooldown: 90 seconds.
@@ -313,6 +345,7 @@ A Fairy of nature capable of spreading scales.
 - Insecticide: You gain Weakness and Slowness while under the effects of Wither.
 
 ## Yuki-Onna
+
 Nature spirit embodying winter itself.
 
 - Summon Snow Golem: You can summon a snow golem every 2 minutes.
@@ -321,6 +354,7 @@ Nature spirit embodying winter itself.
 - Fire Vulnerability: You take 50% more damage from fire.
 
 ## Spring Fairy
+
 Fairy of nature capable of announcing the coming of spring.
 
 - Flower Energy: Whilst near flowers, regenerate health passively and gain strength for 15 seconds.
@@ -333,6 +367,7 @@ Fairy of nature capable of announcing the coming of spring.
 - Cold Weakness: You gain Weakness in cold biomes.
 
 ## Moon Fairy
+
 Playful fairy of light that draws power from the moon and can manipulate sound.
 
 - Stillness: Every 10 seconds, reduce the next incoming damage by 3 and apply Weakness to the attacker for 30 seconds. Does not activate whilst you have Flawless.
@@ -344,12 +379,14 @@ Playful fairy of light that draws power from the moon and can manipulate sound.
 - Moonlight Powered: Whilst not under a clear night sky, reduce armor by 80%.
 
 ## Lunarian
+
 Delicate resident of the Lunar Capital.
 
 - Flawless: You cannot take more than 1 damage at once.
 - Fragile Physique: Your lunar body is delicate, reducing your health to 3 hearts.
 
 ## Lunarian Rabbit
+
 Fast and nimble rabbit from the Lunar Capital.
 
 - Flawless: You cannot take more than 1 damage at once.
@@ -360,6 +397,7 @@ Fast and nimble rabbit from the Lunar Capital.
 - Vegetarian: You can't digest any meat.
 
 ## Violinist Poltergeist
+
 Youkai musician capable of melancholic mind manipulation.
 
 - Sad Violin: When toggled on, entities within 16 blocks including yourself are affected by Weakness.
@@ -368,6 +406,7 @@ Youkai musician capable of melancholic mind manipulation.
 - Artistic Youkai: You have 2 fewer hearts if you aren't affected by Weakness or Strength.
 
 ## Bake-danuki
+
 Racoon dog youkai capable of disguising as anyone.
 
 - Youkai Gate: Every 5 minutes, activate to teleport to your exact position in the Nether. If sneaking, move to the End instead. If you are already in the Nether or the End, move to the overworld instead.
@@ -376,6 +415,7 @@ Racoon dog youkai capable of disguising as anyone.
 - Weak: Melee damage dealt is halved.
 
 ## Fantasy Sensitive
+
 A human sensitive to boundaries.
 
 - What's this?: You start with an ender eye in inventory and have alternative ender eye recipes.
@@ -383,6 +423,7 @@ A human sensitive to boundaries.
 - Nine Lives: You have 1 less heart of health than humans.
 
 ## Potioncrafter
+
 Human magician proficient in crafting potions and gathering mushrooms.
 
 - Unstable Concoction: Activate to throw an Instant Damage II or a 10-second Wither II potion randomly once every 30 seconds.
@@ -394,6 +435,7 @@ Human magician proficient in crafting potions and gathering mushrooms.
 - Weak: Melee damage dealt is halved.
 
 ## Burst Magician
+
 Human magic user proficient in offensive magic and gathering mushrooms.
 
 - Fire Impact: Activate to shoot an explosive fireball every 30 seconds.
@@ -404,6 +446,7 @@ Human magic user proficient in offensive magic and gathering mushrooms.
 - Weak: Melee damage dealt is halved.
 
 ## Poison Youkai
+
 Doll Youkai that unleashes deadly poison.
 
 - Covered in Poison: Every 30 seconds, you take 50% less damage from the next hit and the attacker gains Poison II for 30 seconds.
@@ -415,6 +458,7 @@ Doll Youkai that unleashes deadly poison.
 - Fragile: You have 3 less hearts of health than humans.
 
 ## Star Tengu
+
 A cunning Great Tengu that can manipulate the starry sky.
 
 - Winged: You have Elytra wings without needing to equip any.
@@ -429,6 +473,7 @@ A cunning Great Tengu that can manipulate the starry sky.
 - No Armor: You cannot wear any armor.
 
 ## Martial Artist Youkai
+
 Chinese martial artist capable of using qi.
 
 - Martial Arts: Fist damage, including all melee damage bonuses, is doubled and attack speed is set to 2.
@@ -440,6 +485,7 @@ Chinese martial artist capable of using qi.
 - Unrestrictive Garments: You can only wear leather armor.
 
 ## Trumpeter Poltergeist
+
 Youkai musician capable of maniac mind manipulation.
 
 - Maniac Amplification: Activate once every 2 minutes to apply Strength for 30 seconds to other entities within 16 blocks.
@@ -448,6 +494,7 @@ Youkai musician capable of maniac mind manipulation.
 - Artistic Youkai: You have 2 fewer hearts if you aren't affected by Weakness or Strength.
 
 ## Lucky Cat
+
 Cat Youkai that brings good luck.
 
 - Fortunate Mining: You gain doubled drops from emerald, gold and diamond ores.
@@ -460,6 +507,7 @@ Cat Youkai that brings good luck.
 - Unsilked: Cannot dig blocks with silk touch tools.
 
 ## Taoist Saint
+
 Hermit capable of Taoist magic and attracting desires.
 
 - Sword of Light: Every 30 seconds, deal double damage with your next sword hit, applying Absorption to yourself and players within 16 blocks in line of sight for 30 seconds.
@@ -468,6 +516,7 @@ Hermit capable of Taoist magic and attracting desires.
 - Shikaisen Protection: You can only wear gold armor.
 
 ## Harvest God
+
 God of Harvest capable of enriching farmland and harvesting efficiently.
 
 - Daily Harvest: Non-meat food is 25% more effective for yourself and players within 16 blocks.
@@ -475,6 +524,7 @@ God of Harvest capable of enriching farmland and harvesting efficiently.
 - Farmer Attire: You can only wear leather armor, but you gain +50% armor points.
 
 ## Magatama Crafter
+
 God known for crafting magatama and yin-yang orbs.
 
 - Divine Crafter: Activate to open a crafting table.
@@ -483,6 +533,7 @@ God known for crafting magatama and yin-yang orbs.
 - Orb Reliance: Melee damage dealt is halved and can only be dealt when you have Strength.
 
 ## Phoenix
+
 Undying entity of flame.
 
 - Ascetic Virtues: Whilst above 5 hearts, gain Strength. Whilst at or below 5 hearts, gain Flawless, reducing taken damage to 1.
@@ -492,6 +543,7 @@ Undying entity of flame.
 - Indiscriminate Ignition: Upon dealing damage, if any armor slot is occupied, destroy worn items, gain Strength II for 15 seconds and ignite creatures within 8 blocks.
 
 ## Oomukade
+
 Dragon-eating giant centipede youkai that houses in caves, adept at mining.
 
 - Channeling Strength: Activate to gain Strength for 30 seconds every minute.
@@ -503,6 +555,7 @@ Dragon-eating giant centipede youkai that houses in caves, adept at mining.
 - Negative Aura: You cannot trade with villagers.
 
 ## Night Sparrow
+
 Bird youkai capable of driving people insane through singing.
 
 - Winged: You have Elytra wings without needing to equip any.
@@ -513,6 +566,7 @@ Bird youkai capable of driving people insane through singing.
 - Fragile: You have 3 less hearts of health than humans.
 
 ## Jizo Statue
+
 Animated statue of one of the four principal bodhisattvas.
 
 - Living Projectile: Activate to shoot three wither skulls with a short delay. Cooldown: 60 seconds.
@@ -524,6 +578,7 @@ Animated statue of one of the four principal bodhisattvas.
 - Secluded Introvert: You cannot trade with villagers.
 
 ## Firefly Youkai
+
 A Youkai capable of manipulating insects.
 
 - Swarm: Deal 10 extra damage and apply Poison II for 10 seconds on your next melee hit every 60 seconds.
@@ -537,6 +592,7 @@ A Youkai capable of manipulating insects.
 - Fire Vulnerability: You take 50% more damage from fire.
 
 ## Nue
+
 Ancient Youkai capable of making objects unidentifiable.
 
 - Danmaku Conduit: You start with a Trident enchanted with Sharpness III.
@@ -546,6 +602,7 @@ Ancient Youkai capable of making objects unidentifiable.
 - No Armor: You cannot wear any armor.
 
 ## Nuclear Raven
+
 Hell Raven capable of manipulating nuclear fusion.
 
 - Heat: You have a heat bar. Lose 1% heat per second passively. Gain 4% heat per second in lava, lose 4% heat per second in water.
@@ -559,6 +616,7 @@ Hell Raven capable of manipulating nuclear fusion.
 - Meltdown: When at 100% heat and you have Slowness, explode violently instantly.
 
 ## Oni
+
 Jolly Youkai with great physical strength.
 
 - Oni Physique: You deal 20% more damage and have 20% more health.
@@ -568,6 +626,7 @@ Jolly Youkai with great physical strength.
 - Carnivore: Your diet is restricted to meat, you can't eat vegetables.
 
 ## Spirit Cat
+
 Feline youkai, good at dealing with spirits.
 
 - Spirit Duty: You take half as much damage from undead.
@@ -579,6 +638,7 @@ Feline youkai, good at dealing with spirits.
 - Need for Mobility: You can not wear any heavy armor (armor with protection values higher than chainmail).
 
 ## Jealousy Youkai
+
 A Youkai that feeds of off jealousy.
 
 - Jealousy Defense: You take half as much damage from enemies with 6 hearts or more.
@@ -586,6 +646,7 @@ A Youkai that feeds of off jealousy.
 - Fragile: You have 3 less hearts of health than humans.
 
 ## Elemental Mage
+
 Master of the Elements, capable of casting devastating spells but fragile in physique.
 
 - Magical Catalyst: Right click every 10 seconds to consume the item in hand and cast a spell: Fire Charge = Fireball, Ice = Freeze Ray, Book = Absorption, Iron Ingot = Resistance, Gold Ingot = Regeneration, Dandelion = Saturation.
@@ -597,6 +658,7 @@ Master of the Elements, capable of casting devastating spells but fragile in phy
 - Fragile: You have 3 less hearts of health than humans.
 
 ## Hakurei Exterminator
+
 A lazy shrine maiden skilled in exterminating spirits and youkai when needed.
 
 - Ace Exterminator: You gain a Smite III iron sword on spawn and deal 25% more damage to undead.
@@ -605,12 +667,14 @@ A lazy shrine maiden skilled in exterminating spirits and youkai when needed.
 - Easygoing: Sprinting is disabled unless you have Strength.
 
 ## Hakurei Priestess
+
 A shrine maiden skilled in exterminating spirits and youkai, but gets lazy when hungry.
 
 - Ace Exterminator: You gain a Smite III iron sword on spawn and deal 25% more damage to undead.
 - Hungry and Lazy: Sprinting is disabled earlier when hungry or when under the Hunger effect.
 
 ## Lunatic Rabbit
+
 Moon rabbit tainted by the Earth, capable of manipulating wavelengths and insanity.
 
 - Visionary Tuning: Every 90 seconds, activate to provide Night Vision for 20 seconds to yourself and players within 8 blocks whilst giving Glowing to non-player creatures within 64 blocks.
@@ -621,6 +685,7 @@ Moon rabbit tainted by the Earth, capable of manipulating wavelengths and insani
 - Earthen Impurity: You cannot restore health in any way unless you have Graze or Flawless.
 
 ## Scarlet Vampire
+
 An evolved, long-living vampire with exquisite dietary preferences.
 
 - Bloodsucking: Heal yourself by 1 health after hitting another entity.
@@ -633,6 +698,7 @@ An evolved, long-living vampire with exquisite dietary preferences.
 - Starving Sunlight: You get hungry after being in daylight.
 
 ## Darkness Youkai
+
 Youkai capable of manipulating darkness.
 
 - Short-sighted: Toggle applying Blindness to all entities within 16 blocks, including yourself.
@@ -644,6 +710,7 @@ Youkai capable of manipulating darkness.
 - Fragile: You have 3 less hearts of health than humans.
 
 ## Reverse Goddess
+
 Lunarian Divine Spirit capable of reversing anything.
 
 - Flawless: You cannot take more than 1 damage at once.
@@ -653,6 +720,7 @@ Lunarian Divine Spirit capable of reversing anything.
 - Wordless: Attempting to interact with villagers turns them into witches.
 
 ## Time Manipulator
+
 A human capable of controlling time, rewarding precision.
 
 - Time Flow: Every 30 seconds, if you break a block or deal damage in the last 500 ms, gain Haste, Speed and Strength for 30 seconds.
@@ -660,6 +728,7 @@ A human capable of controlling time, rewarding precision.
 - Need for Mobility: You can not wear any heavy armor (armor with protection values higher than chainmail).
 
 ## Devil's Maid
+
 A servant borrowing her vampire's powers.
 
 - Teleportation: Whenever you want, you may throw an ender pearl which deals no damage, allowing you to teleport.
@@ -671,6 +740,7 @@ A servant borrowing her vampire's powers.
 - Failure Not Tolerated: Upon respawn, transform into the "Time Manipulator" origin.
 
 ## Vampire Huntress
+
 A mysterious time-manipulating vampire hunter from the Outside World.
 
 - Ultra Instinct: Activate every 10 seconds to gain Speed XX and invincibility for half a second.
@@ -679,6 +749,7 @@ A mysterious time-manipulating vampire hunter from the Outside World.
 - Silverwear: You can only wear chainmail armor.
 
 ## Wind Priestess
+
 A shrine maiden blessed by the gods with great self-healing abilities.
 
 - Moriya Blessing: You receive 50% more healing from all sources and have passive regeneration that doesn't use up saturation.
@@ -686,6 +757,7 @@ A shrine maiden blessed by the gods with great self-healing abilities.
 - Armor Fatigue: You move 15% slower if wearing armor better than leather.
 
 ## Miracle Priestess
+
 A shrine maiden capable of using deities' power to perform miracles.
 
 - Faith: You can gather up to 10 Faith Points.
@@ -699,6 +771,7 @@ A shrine maiden capable of using deities' power to perform miracles.
 - No Armor: You cannot wear any armor.
 
 ## Satori
+
 Mind-reading Youkai capable of mental manipulation.
 
 - Changing Perception: Activate to gain Strength, or Invisibility if sneaking, for 20 seconds every 60 seconds.
@@ -708,6 +781,7 @@ Mind-reading Youkai capable of mental manipulation.
 - Fragile: You have 3 less hearts of health than humans.
 
 ## Foul Detective
+
 Mind-reading detective that can solve any mystery.
 
 - Postcognition: You have a meter of understanding.
@@ -719,6 +793,7 @@ Mind-reading detective that can solve any mystery.
 - Fragile: You have 3 less hearts of health than humans.
 
 ## Wicked Hermit
+
 Taoist Hermit capable of passing through matter and necromancy.
 
 - Trick of Wicked Hermit: Apply Mending and Curse of Vanishing to the held tool upon killing a mob.
@@ -726,6 +801,7 @@ Taoist Hermit capable of passing through matter and necromancy.
 - Need for Mobility: You can not wear any heavy armor (armor with protection values higher than chainmail).
 
 ## Amanojaku
+
 Twisted youkai capable of turning over anything.
 
 - Reverse Gravity: Activate to give upwards velocity to yourself and entities within 10 blocks with minimal cooldown.
@@ -736,6 +812,7 @@ Twisted youkai capable of turning over anything.
 - No Armor: You cannot wear any armor.
 
 ## Avatar of Bishamonten
+
 High priest and a representative of the Buddhist deity Bishamonten.
 
 - Radiant Treasure Gun: Every 30 seconds, deal double damage with your next projectile, applying Absorption to yourself and players 16 blocks around you.
@@ -746,6 +823,7 @@ High priest and a representative of the Buddhist deity Bishamonten.
 - No Armor: You cannot wear any armor.
 
 ## Star Fairy
+
 Playful fairy of light that draws power from the stars, capable of detecting moving things.
 
 - Showering Starlight: Every 10 seconds, your next hit deals 3 additional area damage within 3 blocks of the target, and applies Glowing to the victims for 30 seconds.
@@ -757,6 +835,7 @@ Playful fairy of light that draws power from the stars, capable of detecting mov
 - Starlight Powered: Whilst not under a clear night sky, reduce armor by 80%.
 
 ## Secret Esper
+
 Young human with esper powers.
 
 - Large Caliber: Projectiles deal +25% damage to enemies with armor.
@@ -764,6 +843,7 @@ Young human with esper powers.
 - Weak: Melee damage is reduced by 40%.
 
 ## Sun Fairy
+
 Playful fairy of light that draws power from the sun, capable of refracting light.
 
 - Sunshine Needle: Gain 1 charge every 10 seconds, storing up to 7 charges. A charge is used to deal 3 additional damage and briefly set the victim on fire upon a melee or ranged attack.
@@ -774,6 +854,7 @@ Playful fairy of light that draws power from the sun, capable of refracting ligh
 - Sunlight Powered: Whilst not in clear daylight, reduce armor by 80%.
 
 ## Mountain Lake God
+
 Mischievous and mysterious God capable of creating Earthliness.
 
 - Suwa Faith: You have a faith meter that regenerates by 1 every 3 seconds, up to 10 faith points.
@@ -783,6 +864,7 @@ Mischievous and mysterious God capable of creating Earthliness.
 - Earth God: You have 3 fewer hearts whilst not in the overworld.
 
 ## Earth Celestial
+
 Heavenly Celestial capable of manipulating earthly natural disasters.
 
 - Sword of Divine Justice: Start with a legendary celestial sword.
@@ -793,6 +875,7 @@ Heavenly Celestial capable of manipulating earthly natural disasters.
 - No Armor: You cannot wear any armor.
 
 ## Keystone User
+
 Celestial of the Hinanawi clan capable of manipulating keystones.
 
 - World Creation Press: Stone can be used as a melee weapon with 12 AoE damage at 1.0 attack speed, consuming a stone on each hit.
@@ -803,6 +886,7 @@ Celestial of the Hinanawi clan capable of manipulating keystones.
 - No Armor: You cannot wear any armor.
 
 ## Lucky Rabbit
+
 Ancient and mischievous Earth Rabbit Youkai capable of granting luck.
 
 - Rabbit Luck: Activate every 60 seconds to provide Rabbitluck for 30 seconds to yourself and players within 8 blocks, slightly increasing all stats.
@@ -812,6 +896,7 @@ Ancient and mischievous Earth Rabbit Youkai capable of granting luck.
 - Vegetarian: You can't digest any meat.
 
 ## Lightning Ghost
+
 Taoist ghost capable of causing lightning.
 
 - Iruka's Thunder: Every 10 seconds, activate to summon a lightning bolt at the targeted location, up to 30 blocks away.
@@ -822,6 +907,7 @@ Taoist ghost capable of causing lightning.
 - No Lower Body: You cannot wear armor for legs or feet.
 
 ## Disintegration Princess
+
 Lunarian Princess capable of mass destruction and dimensional manipulation.
 
 - Disintegrating Winds: Every 5 minutes, your next hit deals additional 20 void damage to entities within 8 blocks after a short delay.
@@ -833,6 +919,7 @@ Lunarian Princess capable of mass destruction and dimensional manipulation.
 - No Armor: You cannot wear any armor.
 
 ## Kuda-gitsune
+
 A sly fox youkai capable of exploiting weaknesses in one's soul.
 
 - Quick on Feet: You move 15% faster.
@@ -843,6 +930,7 @@ A sly fox youkai capable of exploiting weaknesses in one's soul.
 - Need for Mobility: You can not wear any heavy armor (armor with protection values higher than chainmail).
 
 ## Vampire
+
 Powerful youkai that are weak to water and sun.
 
 - Bloodsucking: Heal yourself by 1 health after hitting another entity.
@@ -854,6 +942,7 @@ Powerful youkai that are weak to water and sun.
 - Starving Sunlight: You get hungry after being in daylight.
 
 ## Wolf Tengu
+
 Wolf Youkai that are highly proficient in combat and shogi.
 
 - Battle Stance: Your melee attacks deal 1 extra damage and you gain 2 armor with a shield equipped.
@@ -861,6 +950,7 @@ Wolf Youkai that are highly proficient in combat and shogi.
 - Guard Duty: You cannot sleep unless you have weakness.
 
 ## Disease Spider
+
 An earth spider youkai capable of manipulating webs and diseases.
 
 - Silk Attack: Activate every 60 seconds to web an enemy, giving them Slowness V for 15 seconds.
@@ -871,6 +961,7 @@ An earth spider youkai capable of manipulating webs and diseases.
 - Need for Mobility: You can not wear any heavy armor (armor with protection values higher than chainmail).
 
 ## Yamawaro
+
 Kappa that live in the woods and can manipulate forest qi.
 
 - Forest Defense: Every 50 seconds, activate to gain Absorption when near logs and Resistance for 30 seconds.
@@ -879,6 +970,7 @@ Kappa that live in the woods and can manipulate forest qi.
 - Fragile: You have 3 less hearts of health than humans.
 
 ## Phantom Swordswoman
+
 Half-phantom from the Netherworld specializing in sword combat.
 
 - Channeling Strength: Activate to gain Strength for 30 seconds every minute.
@@ -889,6 +981,7 @@ Half-phantom from the Netherworld specializing in sword combat.
 - Need for Mobility: You can not wear any heavy armor (armor with protection values higher than chainmail).
 
 ## Gap Youkai
+
 Powerful being capable of manipulating boundaries.
 
 - Boundary of My Stuff: After having visited the End, keep items and experience on death unless you are in the End.
@@ -903,6 +996,7 @@ Powerful being capable of manipulating boundaries.
 - End Vulnerability: You take double damage from end creatures.
 
 ## Sunflower Youkai
+
 A mighty youkai that is very protective of sunflowers.
 
 - Channeling Strength: Activate to gain Strength II for 30 seconds every 80 seconds.
@@ -911,6 +1005,7 @@ A mighty youkai that is very protective of sunflowers.
 - No Armor: You cannot wear any armor.
 
 ## Ghost Princess
+
 Immortal ghost capable of manipulating death.
 
 - Guaranteed Death: Melee hits deal additional 5 void damage with a 3 second delay.

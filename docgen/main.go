@@ -142,7 +142,7 @@ func buildMarkdown(version string, origins []Origin) string {
 	str.WriteString(" of esoterica-origins. It has been automatically generated from the origin/power names and descriptions.\n\n")
 	for _, origin := range origins {
 		// TODO: inefficient calls (does it really matter?)
-		str.WriteString("## " + origin.name + "\n")
+		str.WriteString("## " + origin.name + "\n\n")
 		str.WriteString(origin.description + "\n\n")
 		for _, power := range origin.powers {
 			if !power.hidden {
