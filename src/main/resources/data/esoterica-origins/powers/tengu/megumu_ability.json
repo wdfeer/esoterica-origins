@@ -16,8 +16,8 @@
     "type": "origins:action_over_time",
     "entity_action": {
       "type": "origins:change_resource",
-      "resource": "esoterica-origins:megumu_ability_timer",
-      "change": 1
+      "resource": "*:*_timer",
+      "change": 10
     },
     "condition": {
       "type": "origins:and",
@@ -40,7 +40,7 @@
       "actions": [
         {
           "type": "origins:change_resource",
-          "resource": "esoterica-origins:megumu_ability_timer",
+          "resource": "*:*_timer",
           "change": -99999
         },
         {
@@ -93,7 +93,7 @@
     },
     "condition": {
       "type": "origins:resource",
-      "resource": "esoterica-origins:megumu_ability_timer",
+      "resource": "*:*_timer",
       "comparison": ">=",
       "compare_to": 300
     },
