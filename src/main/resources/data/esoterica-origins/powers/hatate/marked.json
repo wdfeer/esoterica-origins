@@ -5,5 +5,9 @@
     "type": "origins:revoke_power",
     "power": "esoterica-origins:hatate/marked",
     "source": "esoterica-origins:hatate/marking_pawn"
+  },
+  "damage_condition": {
+    "type": "origins:in_tag",
+    "tag": "minecraft:magic"
   }
 }
