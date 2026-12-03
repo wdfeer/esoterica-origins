@@ -26,7 +26,7 @@
         "bientity_action": {
           "type": "origins:target_action",
           "action": {
-            "type": "apply_effect",
+            "type": "origins:apply_effect",
             "effect": {
               "effect": "minecraft:resistance",
               "amplifier": 1,
