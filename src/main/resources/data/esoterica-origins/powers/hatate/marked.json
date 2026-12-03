@@ -2,9 +2,21 @@
   "hidden": true,
   "type": "origins:action_when_damage_taken",
   "entity_action": {
-    "type": "origins:revoke_power",
-    "power": "esoterica-origins:hatate/marked",
-    "source": "esoterica-origins:hatate/marking_pawn"
+    "type": "origins:and",
+    "actions": [
+      {
+        "type": "origins:revoke_power",
+        "power": "esoterica-origins:hatate/marked",
+        "source": "esoterica-origins:hatate/marking_pawn"
+      },
+      {
+        "type": "origins:target_action",
+        "action": {
+          "type": "origins:execute_command",
+          "command": "tag @s remove esoterica-origins_lyrica_marked"
+        }
+      }
+    ]
   },
   "damage_condition": {
     "type": "origins:in_tag",

@@ -4,9 +4,8 @@
   "melee": {
     "type": "origins:target_action_on_hit",
     "entity_action": {
-      "type": "origins:grant_power",
-      "power": "esoterica-origins:hatate/marked",
-      "source": "esoterica-origins:hatate/marking_pawn"
+      "type": "origins:execute_command",
+      "command": "tag @s add esoterica-origins_lyrica_marked"
     }
   },
   "ranged": {
@@ -17,9 +16,18 @@
       "compare_to": 1
     },
     "target_action": {
-      "type": "origins:grant_power",
-      "power": "esoterica-origins:hatate/marked",
-      "source": "esoterica-origins:hatate/marking_pawn"
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:execute_command",
+          "command": "tag @s add esoterica-origins_lyrica_marked"
+        },
+        {
+          "type": "origins:grant_power",
+          "power": "esoterica-origins:hatate/marked",
+          "source": "esoterica-origins:hatate/marking_pawn"
+        }
+      ]
     }
   }
 }
