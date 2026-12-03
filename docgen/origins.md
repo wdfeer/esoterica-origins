@@ -427,8 +427,8 @@ Youkai musician capable of illusionary musical ensemble.
 - Maniac Integration: Whilst you Strength but not Weakness, players within 32 blocks including yourself gain Speed.
 - Illusion of the Dead: Whilst you have Weakness but not Strength, entities within 16 blocks gain Resistance II. You gain Resistance III instead.
 - Floating Illusion: Whilst you have both Weakness and Strength, gain creative flight.
-- Melancholic Notes: You have 2 fewer hearts if you aren't affected by Weakness.
-- Maniac Notes: You have 2 fewer hearts if you aren't affected Strength.
+- Melancholic Notes: You have 3 fewer hearts if you aren't affected by Weakness.
+- Maniac Notes: You have 3 fewer hearts if you aren't affected by Strength.
 
 ## Bake-danuki
 
