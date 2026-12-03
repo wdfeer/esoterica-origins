@@ -1,6 +1,6 @@
 {
   "name": "Collecting Thoughts",
-  "description": "Players that have ever been within 8 blocks of you, including yourself, gain the ability to mark entities by dealing damage. Marked entities are visible through walls for you.",
+  "description": "Players that have ever been within 8 blocks of you, including yourself, gain the ability to mark entities by dealing damage.",
   "type": "origins:action_over_time",
   "interval": 10,
   "entity_action": {

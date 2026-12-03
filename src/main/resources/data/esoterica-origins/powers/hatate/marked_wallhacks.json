@@ -1,0 +1,9 @@
+{
+  "name": "Thoughtography",
+  "description": "You can see marked entities through walls.",
+  "type": "origins:entity_glow",
+  "condition": {
+    "type": "origins:power",
+    "power": "esoterica-origins:hatate/marked"
+  }
+}
