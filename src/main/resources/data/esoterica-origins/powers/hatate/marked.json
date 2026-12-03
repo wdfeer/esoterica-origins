@@ -1,0 +1,9 @@
+{
+  "hidden": true,
+  "type": "origins:action_when_damage_taken",
+  "entity_action": {
+    "type": "origins:revoke_power",
+    "power": "esoterica-origins:hatate/marked",
+    "source": "esoterica-origins:hatate/marking_pawn"
+  }
+}

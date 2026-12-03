@@ -1,0 +1,25 @@
+{
+  "hidden": true,
+  "type": "origins:multiple",
+  "melee": {
+    "type": "origins:target_action_on_hit",
+    "entity_action": {
+      "type": "origins:grant_power",
+      "power": "esoterica-origins:hatate/marked",
+      "source": "esoterica-origins:hatate/marking_pawn"
+    }
+  },
+  "ranged": {
+    "type": "origins:modify_projectile_damage",
+    "damage_condition": {
+      "type": "origins:amount",
+      "comparison": ">=",
+      "compare_to": 1
+    },
+    "target_action": {
+      "type": "origins:grant_power",
+      "power": "esoterica-origins:hatate/marked",
+      "source": "esoterica-origins:hatate/marking_pawn"
+    }
+  }
+}
