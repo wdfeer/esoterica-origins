@@ -176,8 +176,8 @@ Crow Tengu capable of remote photography.
 
 - Collecting Thoughts: Players that have ever been within 8 blocks of you, including yourself, gain the ability to mark entities by dealing damage.
 - Thoughtography: You can see marked entities through walls.
-- Thin Leyline: Marked entities are unmarked when they take magic damage.
-- Panoramic Shot: Activate once every 60 seconds to deal 8 magic damage to every marked entity in the world.
+- Thin Leyline: Marked entities take doubled magic damage and are unmarked when they take magic damage.
+- Panoramic Shot: Activate once every 60 seconds to deal 6 magic damage to every marked entity in the world.
 - Winged: You have Elytra wings without needing to equip any.
 - Quick on Feet: As a Tengu you move 10% faster.
 - Acrobatics: You never take fall damage, no matter from which height you fall.

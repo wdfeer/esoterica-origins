@@ -5,8 +5,8 @@
     "type": "origins:target_action_on_hit",
     "damage_condition": {
       "inverted": true,
-      "type": "origins:in_tag",
-      "tag": "minecraft:magic"
+      "type": "origins:name",
+      "name": "magic"
     },
     "entity_action": {
       "type": "origins:grant_power",
@@ -18,8 +18,8 @@
     "type": "origins:modify_projectile_damage",
     "damage_condition": {
       "inverted": true,
-      "type": "origins:in_tag",
-      "tag": "minecraft:magic"
+      "type": "origins:name",
+      "name": "magic"
     },
     "target_action": {
       "type": "origins:grant_power",

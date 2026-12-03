@@ -15,14 +15,14 @@
   "revoke_self": {
     "type": "origins:modify_damage_taken",
     "damage_condition": {
-      "type": "origins:in_tag",
-      "tag": "minecraft:magic"
+      "type": "origins:name",
+      "name": "magic"
     },
     "modifier": {
       "operation": "multiply_total",
       "value": 1.0
     },
-    "entity_action": {
+    "self_action": {
       "type": "origins:revoke_power",
       "power": "esoterica-origins:hatate/marked",
       "source": "esoterica-origins:hatate/marking_pawn"
