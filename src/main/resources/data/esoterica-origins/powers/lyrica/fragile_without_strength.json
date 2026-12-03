@@ -1,0 +1,15 @@
+{
+  "name": "Maniac Notes",
+  "description": "You have 2 fewer hearts if you aren't affected Strength.",
+  "type": "origins:conditioned_attribute",
+  "modifier": {
+    "attribute": "minecraft:generic.max_health",
+    "operation": "multiply_total",
+    "value": -0.2
+  },
+  "condition": {
+    "inverted": true,
+    "type": "origins:status_effect",
+    "effect": "minecraft:strength"
+  }
+}
