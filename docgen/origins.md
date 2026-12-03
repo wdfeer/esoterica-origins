@@ -418,6 +418,18 @@ Youkai musician capable of melancholic mind manipulation.
 - Maniac Consume: Every 15 seconds of "Sad Violin", Strength is removed from entities within 16 blocks, including yourself.
 - Artistic Youkai: You have 2 fewer hearts if you aren't affected by Weakness or Strength.
 
+## Keyboard Poltergeist
+
+Youkai musician capable of illusionary musical ensemble.
+
+- Maniac Illusion: Activate to gain Strength for 20 seconds every 40 seconds.
+- Melancholy Illusion: Activate to gain Weakness for 30 seconds every minute.
+- Maniac Integration: Whilst you Strength but not Weakness, players within 32 blocks including yourself gain Speed.
+- Illusion of the Dead: Whilst you have Weakness but not Strength, entities within 16 blocks gain Resistance II. You gain Resistance III instead.
+- Floating Illusion: Whilst you have both Weakness and Strength, gain creative flight.
+- Melancholic Notes: You have 2 fewer hearts if you aren't affected by Weakness.
+- Maniac Notes: You have 2 fewer hearts if you aren't affected Strength.
+
 ## Bake-danuki
 
 Racoon dog youkai capable of disguising as anyone.
