@@ -42,7 +42,8 @@
         "type": "origins:apply_effect",
         "effect": {
           "effect": "minecraft:speed",
-          "duration": 20
+          "duration": 20,
+          "is_ambient": true
         }
       }
     }
