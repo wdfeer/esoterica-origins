@@ -1,5 +1,5 @@
 {
   "name": "Thin Leyline",
-  "description": "Marked entities are unmarked when they take magic damage.",
+  "description": "Marked entities take doubled magic damage and are unmarked when they take magic damage.",
   "type": "origins:simple"
 }
