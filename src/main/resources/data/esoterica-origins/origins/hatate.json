@@ -1,0 +1,14 @@
+{
+  "powers": [
+    "esoterica-origins:tengu/hatate_glowing_projectile",
+    "esoterica-origins:tengu/hatate_glowing_global_damage",
+    "origins:elytra",
+    "esoterica-origins:tengu/movespeed",
+    "origins:fall_immunity",
+    "esoterica-origins:tengu/turtle_with_armor_or_shield"
+  ],
+  "icon": "minecraft:filled_map",
+  "impact": 3,
+  "name": "Spirit Photographer",
+  "description": "Crow Tengu capable of remote photography."
+}
