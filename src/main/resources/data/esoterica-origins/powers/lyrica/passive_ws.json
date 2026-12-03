@@ -1,0 +1,18 @@
+{
+  "name": "Floating Illusion",
+  "description": "Whilst you have both Weakness and Strength, gain creative flight.",
+  "type": "origins:creative_flight",
+  "condition": {
+    "type": "origins:and",
+    "conditions": [
+      {
+        "type": "origins:status_effect",
+        "effect": "minecraft:weakness"
+      },
+      {
+        "type": "origins:status_effect",
+        "effect": "minecraft:strength"
+      }
+    ]
+  }
+}
