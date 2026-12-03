@@ -1,0 +1,15 @@
+{
+  "powers": [
+    "esoterica-origins:lyrica/active_strength",
+    "esoterica-origins:lyrica/active_weakness",
+    "esoterica-origins:lyrica/passive_s",
+    "esoterica-origins:lyrica/passive_w",
+    "esoterica-origins:lyrica/passive_ws",
+    "esoterica-origins:lyrica/fragile_without_weakness",
+    "esoterica-origins:lyrica/fragile_without_strength"
+  ],
+  "icon": "minecraft:calibrated_sculk_sensor",
+  "impact": 3,
+  "name": "Keyboard Poltergeist",
+  "description": "Youkai musician capable of illusionary musical ensemble."
+}
