@@ -1,0 +1,48 @@
+{
+  "name": "Illusion of the Dead",
+  "description": "Whilst you have Weakness but not Strength, entities within 16 blocks gain Resistance II. You gain Resistance III instead.",
+  "type": "origins:action_over_time",
+  "interval": 10,
+  "condition": {
+    "type": "origins:and",
+    "conditions": [
+      {
+        "type": "origins:status_effect",
+        "effect": "minecraft:weakness"
+      },
+      {
+        "inverted": true,
+        "type": "origins:status_effect",
+        "effect": "minecraft:strength"
+      }
+    ]
+  },
+  "entity_action": {
+    "type": "origins:and",
+    "actions": [
+      {
+        "type": "origins:area_of_effect",
+        "radius": 16,
+        "bientity_action": {
+          "type": "origins:target_action",
+          "action": {
+            "type": "apply_effect",
+            "effect": {
+              "effect": "minecraft:resistance",
+              "amplifier": 1,
+              "duration": 20
+            }
+          }
+        }
+      },
+      {
+        "type": "apply_effect",
+        "effect": {
+          "effect": "minecraft:resistance",
+          "amplifier": 2,
+          "duration": 20
+        }
+      }
+    ]
+  }
+}
