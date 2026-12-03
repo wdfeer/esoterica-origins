@@ -3,17 +3,23 @@
   "type": "origins:multiple",
   "melee": {
     "type": "origins:target_action_on_hit",
+    "damage_condition": {
+      "inverted": true,
+      "type": "origins:in_tag",
+      "tag": "minecraft:magic"
+    },
     "entity_action": {
-      "type": "origins:execute_command",
-      "command": "tag @s add esoterica-origins_hatate_marked"
+      "type": "origins:grant_power",
+      "power": "esoterica-origins:hatate/marked",
+      "source": "esoterica-origins:hatate/marking_pawn"
     }
   },
   "ranged": {
     "type": "origins:modify_projectile_damage",
     "damage_condition": {
-      "type": "origins:amount",
-      "comparison": ">=",
-      "compare_to": 1
+      "inverted": true,
+      "type": "origins:in_tag",
+      "tag": "minecraft:magic"
     },
     "target_action": {
       "type": "origins:grant_power",
