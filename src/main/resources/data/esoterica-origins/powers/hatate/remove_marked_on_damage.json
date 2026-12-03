@@ -1,0 +1,5 @@
+{
+  "name": "Thin Leyline",
+  "description": "Marked entities are unmarked when they take damage.",
+  "type": "origins:simple"
+}
