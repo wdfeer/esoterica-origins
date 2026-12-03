@@ -2,6 +2,9 @@
   "name": "Melancholy Illusion",
   "description": "Activate to gain Weakness for 30 seconds every minute.",
   "type": "origins:active_self",
+  "key": {
+    "key": "key.origins.secondary_active"
+  },
   "entity_action": {
     "type": "origins:and",
     "actions": [
