@@ -1,0 +1,19 @@
+{
+  "name": "Orb Reliance",
+  "description": "You deal -60% melee damage but +2 projectile damage.",
+  "type": "origins:multiple",
+  "reduce_melee": {
+    "type": "origins:modify_damage_dealt",
+    "modifier": {
+      "operation": "multiply_total",
+      "value": -0.6
+    }
+  },
+  "increase_projectile": {
+    "type": "origins:modify_projectile_damage",
+    "modifier": {
+      "operation": "addition",
+      "value": 2
+    }
+  }
+}
