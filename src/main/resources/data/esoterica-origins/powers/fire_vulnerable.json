@@ -3,11 +3,8 @@
   "description": "You take 50% more damage from fire.",
   "type": "origins:modify_damage_taken",
   "damage_condition": {
-    "type": "origins:attacker",
-    "damage_condition": {
-      "type": "origins:in_tag",
-      "tag": "minecraft:is_fire"
-    }
+    "type": "origins:in_tag",
+    "tag": "minecraft:is_fire"
   },
   "modifier": {
     "name": "Weak to fire damage",
