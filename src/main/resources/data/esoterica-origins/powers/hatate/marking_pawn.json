@@ -16,18 +16,9 @@
       "compare_to": 1
     },
     "target_action": {
-      "type": "origins:and",
-      "actions": [
-        {
-          "type": "origins:execute_command",
-          "command": "tag @s add esoterica-origins_lyrica_marked"
-        },
-        {
-          "type": "origins:grant_power",
-          "power": "esoterica-origins:hatate/marked",
-          "source": "esoterica-origins:hatate/marking_pawn"
-        }
-      ]
+      "type": "origins:grant_power",
+      "power": "esoterica-origins:lyrica/marked",
+      "source": "esoterica-origins:lyrica/marking_pawn"
     }
   }
 }

@@ -11,21 +11,9 @@
     "type": "origins:selector_action",
     "selector": "@e[tag = esoterica-origins_lyrica_marked]",
     "bientity_action": {
-      "type": "origins:and",
-      "actions": [
-        {
-          "type": "origins:damage",
-          "amount": 8,
-          "damage_type": "minecraft:magic"
-        },
-        {
-          "type": "origins:target_action",
-          "action": {
-            "type": "origins:execute_command",
-            "command": "tag @s remove esoterica-origins_lyrica_marked"
-          }
-        }
-      ]
+      "type": "origins:damage",
+      "amount": 8,
+      "damage_type": "minecraft:magic"
     }
   }
 }
