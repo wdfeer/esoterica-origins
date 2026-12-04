@@ -6,14 +6,6 @@
     "type": "origins:and",
     "actions": [
       {
-        "type": "origins:equipped_item_action",
-        "equipment_slot": "mainhand",
-        "action": {
-          "type": "origins:consume",
-          "amount": 1
-        }
-      },
-      {
         "type": "origins:if_else_list",
         "actions": [
           {
@@ -150,15 +142,19 @@
               }
             },
             "action": {
-              "type": "origins:apply_effect",
-              "effect": {
-                "effect": "minecraft:saturation",
-                "duration": 600,
-                "amplifier": 0
-              }
+              "type": "origins:execute_command",
+              "command": "effect give @s saturation 600 0"
             }
           }
         ]
+      },
+      {
+        "type": "origins:equipped_item_action",
+        "equipment_slot": "mainhand",
+        "action": {
+          "type": "origins:consume",
+          "amount": 1
+        }
       }
     ]
   },
