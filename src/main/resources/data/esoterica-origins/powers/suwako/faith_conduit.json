@@ -1,6 +1,6 @@
 {
   "name": "Frog Blessing",
-  "description": "While at 5 or more faith, you and players within 8 blocks gain Conduit Power.",
+  "description": "While at full faith, you and players within 8 blocks gain Conduit Power for 30 seconds.",
   "type": "origins:action_over_time",
   "interval": 5,
   "entity_action": {
@@ -13,9 +13,9 @@
         "type": "origins:apply_effect",
         "effect": {
           "effect": "minecraft:conduit_power",
-          "duration": 40,
+          "duration": 600,
           "amplifier": 0,
-          "is_ambient": true,
+          "is_ambient": false,
           "show_particles": false,
           "show_icon": true
         }
@@ -41,6 +41,6 @@
     "type": "origins:resource",
     "resource": "esoterica-origins:suwako/faith_resource",
     "comparison": ">=",
-    "compare_to": 5
+    "compare_to": 20
   }
 }
