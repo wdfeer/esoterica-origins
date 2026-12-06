@@ -10,7 +10,7 @@
     "type": "origins:entity_glow",
     "condition": {
       "type": "origins:power_active",
-      "power": "esoterica-origins:aunn/intruder_alert_toggle"
+      "power": "*:*_toggle"
     },
     "bientity_condition": {
       "type": "origins:distance",
