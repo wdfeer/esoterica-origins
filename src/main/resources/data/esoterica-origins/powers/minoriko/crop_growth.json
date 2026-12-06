@@ -1,30 +1,40 @@
 {
   "name": "Goddess' Blessing",
-  "description": "Crops and saplings next to you grow instantly.",
-  "type": "origins:action_over_time",
-  "interval": 2,
-  "entity_action": {
-    "type": "origins:block_action_at",
-    "block_action": {
-      "type": "origins:area_of_effect",
-      "radius": 2,
-      "shape": "cube",
-      "block_condition": {
-        "type": "origins:or",
-        "conditions": [
-          {
-            "type": "origins:in_tag",
-            "tag": "minecraft:crops"
-          },
-          {
-            "type": "origins:in_tag",
-            "tag": "minecraft:saplings"
-          }
-        ]
-      },
+  "description": "When toggled on, crops and saplings next to you grow instantly.",
+  "type": "origins:multiple",
+  "toggle": {
+    "type": "origins:toggle"
+  },
+  "ability": {
+    "type": "origins:action_over_time",
+    "interval": 2,
+    "condition": {
+      "type": "origins:power_active",
+      "power": "*:*_toggle"
+    },
+    "entity_action": {
+      "type": "origins:block_action_at",
       "block_action": {
-        "type": "origins:bonemeal",
-        "effects": true
+        "type": "origins:area_of_effect",
+        "radius": 2,
+        "shape": "cube",
+        "block_condition": {
+          "type": "origins:or",
+          "conditions": [
+            {
+              "type": "origins:in_tag",
+              "tag": "minecraft:crops"
+            },
+            {
+              "type": "origins:in_tag",
+              "tag": "minecraft:saplings"
+            }
+          ]
+        },
+        "block_action": {
+          "type": "origins:bonemeal",
+          "effects": true
+        }
       }
     }
   }

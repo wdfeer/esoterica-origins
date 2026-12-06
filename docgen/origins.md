@@ -544,8 +544,8 @@ Hermit capable of Taoist magic and attracting desires.
 
 God of Harvest capable of enriching farmland and harvesting efficiently.
 
+- Goddess' Blessing: When toggled on, crops and saplings next to you grow instantly.
 - Daily Harvest: Non-meat food is 25% more effective for yourself and players within 16 blocks.
-- Goddess' Blessing: Crops and saplings next to you grow instantly.
 - Farmer Attire: You can only wear leather armor, but you gain +50% armor points.
 
 ## Magatama Crafter
