@@ -362,7 +362,7 @@ A Fairy of nature capable of spreading scales.
 Nature spirit embodying winter itself.
 
 - Summon Snow Golem: You can summon a snow golem every 2 minutes.
-- Rock Snow: Snowballs deal 4 damage when thrown.
+- Danmaku-infused Snow: You and snow golems within 16 blocks deal 4 damage with snowballs.
 - Spirit of Winter: You spawn in a snowy plains biome.
 - Fire Vulnerability: You take 50% more damage from fire.
 

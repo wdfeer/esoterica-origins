@@ -1,0 +1,24 @@
+{
+  "hidden": true,
+  "type": "origins:multiple",
+  "snowball_boost": {
+    "type": "origins:modify_projectile_damage",
+    "damage_condition": {
+      "type": "origins:projectile",
+      "projectile": "minecraft:snowball"
+    },
+    "modifier": {
+      "operation": "addition",
+      "value": 4.0
+    }
+  },
+  "revoke_self": {
+    "type": "origins:action_over_time",
+    "entity_action": {
+      "type": "origins:revoke_power",
+      "power": "esoterica-origins:letty/snowballs_hurt_buff",
+      "source": "esoterica-origins:letty/snowballs_hurt_aura"
+    },
+    "interval": 48
+  }
+}

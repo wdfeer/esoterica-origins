@@ -1,0 +1,25 @@
+{
+  "name": "Danmaku-infused Snow",
+  "description": "You and snow golems within 16 blocks deal 4 damage with snowballs.",
+  "type": "origins:action_over_time",
+  "entity_action": {
+    "type": "origins:area_of_effect",
+    "radius": 16,
+    "bientity_action": {
+      "type": "origins:target_action",
+      "action": {
+        "type": "origins:grant_power",
+        "power": "esoterica-origins:letty/snowballs_hurt_buff",
+        "source": "esoterica-origins:letty/snowballs_hurt_aura"
+      }
+    },
+    "bientity_condition": {
+      "type": "origins:target_condition",
+      "condition": {
+        "type": "origins:entity_type",
+        "entity_type": "minecraft:snow_golem"
+      }
+    }
+  },
+  "interval": 2
+}
