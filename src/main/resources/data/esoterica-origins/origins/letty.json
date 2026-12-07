@@ -1,8 +1,8 @@
 {
   "powers": [
-    "esoterica-origins:summon_snowgolem",
-    "esoterica-origins:snowballs_hurt",
-    "esoterica-origins:snow_spawn",
+    "esoterica-origins:letty/summon_snowgolem",
+    "esoterica-origins:letty/snowballs_hurt",
+    "esoterica-origins:letty/snow_spawn",
     "esoterica-origins:fire_vulnerable"
   ],
   "icon": "minecraft:snow_block",
