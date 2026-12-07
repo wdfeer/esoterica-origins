@@ -644,10 +644,10 @@ Hell Raven capable of manipulating nuclear fusion.
 
 Jolly Youkai with great physical strength.
 
-- Oni Physique: You deal 20% more damage and have 20% more health.
+- Oni Physique: You deal 20% more melee damage and have 20% more health.
 - Fire Immunity: You are immune to all types of fire damage.
 - Ranged Inability: You deal half as much damage with all projectiles.
-- Festive Dining: You gain slowness for 30 seconds after eating.
+- Festive Dining: You gain Slowness for 30 seconds after eating.
 - Carnivore: Your diet is restricted to meat, you can't eat vegetables.
 
 ## Spirit Cat
