@@ -77,12 +77,9 @@
             }
           },
           "bientity_action": {
-            "type": "origins:target_action",
-            "action": {
-              "type": "origins:damage",
-              "amount": 5,
-              "damage_type": "minecraft:player_explosion"
-            }
+            "type": "origins:damage",
+            "amount": 5,
+            "damage_type": "minecraft:player_explosion"
           }
         }
       ]
@@ -140,12 +137,9 @@
             }
           },
           "bientity_action": {
-            "type": "origins:target_action",
-            "action": {
-              "type": "origins:damage",
-              "amount": 5,
-              "damage_type": "minecraft:player_explosion"
-            }
+            "type": "origins:damage",
+            "amount": 5,
+            "damage_type": "minecraft:player_explosion"
           }
         }
       ]

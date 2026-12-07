@@ -12,12 +12,9 @@
       "type": "origins:and",
       "actions": [
         {
-          "type": "origins:target_action",
-          "action": {
-            "type": "origins:damage",
-            "amount": 8,
-            "damage_type": "minecraft:magic"
-          }
+          "type": "origins:damage",
+          "amount": 8,
+          "damage_type": "minecraft:magic"
         },
         {
           "type": "origins:actor_action",
