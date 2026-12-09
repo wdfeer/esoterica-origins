@@ -30,7 +30,7 @@
       }
     ]
   },
-  "cooldown": 1400,
+  "cooldown": 1600,
   "hud_render": {
     "should_render": true,
     "sprite_location": "origins:textures/gui/community/spiderkolo/resource_bar_02.png",
