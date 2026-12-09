@@ -80,9 +80,9 @@ God who governs the act of trading.
 
 Playful spirit of nature that draws energy from flowers and has power over cold.
 
-- Frost Armor: When near snow or ice blocks, gain 10 Armor and Resistance for 20 seconds.
+- Frost Matrix: Whilst within 16 blocks of snow or ice blocks, gain 12 armor.
 - Rock Snow: Snowballs deal 4 damage when thrown.
-- Flower Energy: Whilst near flowers, regenerate health passively and gain strength for 15 seconds.
+- Flower Energy: Whilst near flowers, regenerate health passively and gain Strength for 15 seconds.
 - Winged: You have Elytra wings without needing to equip any.
 - Fragile: You have 3 less hearts of health than humans.
 - Need for Mobility: You can not wear any heavy armor (armor with protection values higher than chainmail).
@@ -153,7 +153,7 @@ An evolved vampire with devastating powers.
 
 Playful spirit of nature that draws power from flowers.
 
-- Flower Energy: Whilst near flowers, regenerate health passively and gain strength for 15 seconds.
+- Flower Energy: Whilst near flowers, regenerate health passively and gain Strength for 15 seconds.
 - Winged: You have Elytra wings without needing to equip any.
 - Natural Diet: Gain extra food points from eating but you cannot eat meat.
 - Fragile: You have 3 less hearts of health than humans.
@@ -370,7 +370,7 @@ Nature spirit embodying winter itself.
 
 Fairy of nature capable of announcing the coming of spring.
 
-- Flower Energy: Whilst near flowers, regenerate health passively and gain strength for 15 seconds.
+- Flower Energy: Whilst near flowers, regenerate health passively and gain Strength for 15 seconds.
 - Spring Declaration: You move 10% faster in temperate climate biomes.
 - Winged: You have Elytra wings without needing to equip any.
 - Gift of the Winds: Every 30 seconds, you are able to launch about 20 blocks up into the air.
