@@ -33,12 +33,9 @@
                     }
                   },
                   {
-                    "type": "origins:target_action",
-                    "action": {
-                      "type": "origins:damage",
-                      "amount": 1,
-                      "damage_type": "minecraft:on_fire"
-                    }
+                    "type": "origins:damage",
+                    "amount": 1,
+                    "damage_type": "minecraft:on_fire"
                   }
                 ]
               }
@@ -65,12 +62,9 @@
                     }
                   },
                   {
-                    "type": "origins:target_action",
-                    "action": {
-                      "type": "origins:damage",
-                      "amount": 3,
-                      "damage_type": "minecraft:on_fire"
-                    }
+                    "type": "origins:damage",
+                    "amount": 3,
+                    "damage_type": "minecraft:on_fire"
                   }
                 ]
               }
@@ -92,12 +86,9 @@
                     }
                   },
                   {
-                    "type": "origins:target_action",
-                    "action": {
-                      "type": "origins:damage",
-                      "amount": 6,
-                      "damage_type": "minecraft:on_fire"
-                    }
+                    "type": "origins:damage",
+                    "amount": 6,
+                    "damage_type": "minecraft:on_fire"
                   }
                 ]
               }
