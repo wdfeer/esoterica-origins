@@ -81,7 +81,7 @@ God who governs the act of trading.
 Playful spirit of nature that draws energy from flowers and has power over cold.
 
 - Frost Matrix: Whilst within 16 blocks of snow or ice blocks, gain 12 armor.
-- Rock Snow: Snowballs deal 4 damage when thrown.
+- Rock Snow: Snowballs deal 6 damage when thrown.
 - Flower Energy: Whilst near flowers, regenerate health passively and gain Strength for 15 seconds.
 - Winged: You have Elytra wings without needing to equip any.
 - Fragile: You have 3 less hearts of health than humans.

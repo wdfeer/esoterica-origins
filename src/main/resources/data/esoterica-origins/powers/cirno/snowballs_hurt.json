@@ -1,6 +1,6 @@
 {
   "name": "Rock Snow",
-  "description": "Snowballs deal 4 damage when thrown.",
+  "description": "Snowballs deal 6 damage when thrown.",
   "type": "origins:modify_projectile_damage",
   "damage_condition": {
     "type": "origins:projectile",
@@ -8,6 +8,6 @@
   },
   "modifier": {
     "operation": "addition",
-    "value": 4.0
+    "value": 6.0
   }
 }
