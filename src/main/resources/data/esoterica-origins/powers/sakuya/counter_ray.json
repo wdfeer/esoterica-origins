@@ -9,12 +9,9 @@
     "entity": true,
     "fluid_handling": "none",
     "bientity_action": {
-      "type": "origins:target_action",
-      "action": {
-        "type": "origins:damage",
-        "amount": 9,
-        "damage_type": "minecraft:magic"
-      }
+      "type": "origins:damage",
+      "amount": 9,
+      "damage_type": "minecraft:magic"
     },
     "command_at_hit": "particle block iron_block ~ ~ ~ 0.3 0.3 0.3 1 32 normal",
     "command_along_ray": "particle block iron_block ~ ~ ~ 0.05 0.05 0.05 1 2 normal",
