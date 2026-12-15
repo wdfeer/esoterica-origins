@@ -39,18 +39,8 @@
       "change": -1
     },
     "target_action": {
-      "type": "origins:and",
-      "actions": [
-        {
-          "type": "origins:damage",
-          "amount": 3,
-          "damage_type": "minecraft:player_attack"
-        },
-        {
-          "type": "origins:set_on_fire",
-          "duration": 3
-        }
-      ]
+      "type": "origins:set_on_fire",
+      "duration": 3
     }
   },
   "ranged": {
@@ -71,18 +61,8 @@
       "change": -1
     },
     "target_action": {
-      "type": "origins:and",
-      "actions": [
-        {
-          "type": "origins:damage",
-          "amount": 3,
-          "damage_type": "minecraft:player_attack"
-        },
-        {
-          "type": "origins:set_on_fire",
-          "duration": 3
-        }
-      ]
+      "type": "origins:set_on_fire",
+      "duration": 3
     }
   }
 }
