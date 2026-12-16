@@ -687,7 +687,7 @@ Master of the Elements, capable of casting devastating spells but fragile in phy
 Youkai drummer capable of making anything follow a rhythm.
 
 - Rhythm of Battle: Every 4 hits, deal 6 damage to other entities within 8 blocks. Entities with armor take doubled damage.
-- Beat of the Lands: Every 4 blocks dug, gain Haste II for 1 second.
+- Beat of the Lands: Each fourth block dug is broken twice as fast.
 - Counter Percussion: You are completely immune to explosion damage.
 - Sound Falloff: You deal half as much damage with projectiles to targets that are further than 16 blocks away.
 - Groundbound: You cannot equip an elytra.
