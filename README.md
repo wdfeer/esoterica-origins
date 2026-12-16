@@ -24,10 +24,21 @@ See [the origin list](https://github.com/wdfeer/esoterica-origins/blob/master/do
 
 Flawless and Graze are 1-to-1 inspired by [Touhou: Lost Branch of Legend](https://store.steampowered.com/app/1140150/Touhou_Lost_Branch_of_Legend/).
 
-# Obvious stuff
+# Requirements
+
+Made for Fabric but can be ran on Forge with appropriate compatibility tools.
+Requirements per modloader:
+
+**Fabric**:
+- [Fabric API](https://modrinth.com/mod/fabric-api)
+- [Origins](https://modrinth.com/mod/origins)
+
+**Forge**:
+- [Sinytra Connector](https://modrinth.com/mod/connector)
+- [Forgified Fabric API](https://modrinth.com/mod/forgified-fabric-api)
+- [Origins](https://modrinth.com/mod/origins)
+
+# Disclaimer
 
 _東方Project and all related characters are intellectual property of **Team Shanghai Alice** aka **ZUN**_
 
-<hr>
-
-Requires [Origins](https://modrinth.com/mod/origins) and [Fabric API](https://modrinth.com/mod/fabric-api). 
