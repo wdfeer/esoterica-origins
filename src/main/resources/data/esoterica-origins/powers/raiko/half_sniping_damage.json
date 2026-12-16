@@ -1,0 +1,14 @@
+{
+  "name": "Sound Falloff",
+  "description": "You deal half as much damage with projectiles to targets that are further than 16 blocks away.",
+  "type": "origins:modify_projectile_damage",
+  "bientity_condition": {
+    "type": "origins:distance",
+    "comparison": ">",
+    "compare_to": 16
+  },
+  "modifier": {
+    "operation": "multiply_total",
+    "value": -0.5
+  }
+}
