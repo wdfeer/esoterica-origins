@@ -1,6 +1,7 @@
 {
   "powers": [
-    "raiko/armorless_aura"
+    "raiko/armorless_aura",
+    "raiko/strength_without_resistance"
   ],
   "icon": "minecraft:barrel",
   "impact": 3,
