@@ -1,6 +1,6 @@
 {
   "name": "Raging Taiko",
-  "description": "Whilst toggled on, other entities within 8 blocks lose armor.",
+  "description": "If toggled on, you gain Resistance, whilst other entities within 8 blocks lose armor.",
   "type": "origins:multiple",
   "toggle": {
     "type": "origins:toggle"
@@ -24,5 +24,21 @@
       }
     },
     "interval": 2
+  },
+  "self_buff": {
+    "type": "origins:stacking_status_effect",
+    "min_stacks": 0,
+    "max_stacks": 1,
+    "duration_per_stack": 20,
+    "effect": {
+      "effect": "minecraft:resistance",
+      "is_ambient": true,
+      "show_particles": false,
+      "show_icon": true
+    },
+    "condition": {
+      "type": "origins:power_active",
+      "power": "esoterica-origins:raiko/armorless_aura_toggle"
+    }
   }
 }
