@@ -35,6 +35,7 @@ Requirements per modloader:
 
 **Forge**:
 - [Sinytra Connector](https://modrinth.com/mod/connector)
+- [Connector Extras](https://modrinth.com/mod/connector-extras)
 - [Forgified Fabric API](https://modrinth.com/mod/forgified-fabric-api)
 - [Origins](https://modrinth.com/mod/origins)
 
