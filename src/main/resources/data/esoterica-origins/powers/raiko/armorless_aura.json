@@ -1,0 +1,28 @@
+{
+  "name": "Raging Taiko",
+  "description": "Whilst toggled on, other entities within 8 blocks lose armor.",
+  "type": "origins:multiple",
+  "toggle": {
+    "type": "origins:toggle"
+  },
+  "aura": {
+    "type": "origins:action_over_time",
+    "condition": {
+      "type": "origins:power_active",
+      "power": "esoterica-origins:raiko/armorless_aura_toggle"
+    },
+    "entity_action": {
+      "type": "origins:area_of_effect",
+      "radius": 8,
+      "bientity_action": {
+        "type": "origins:target_action",
+        "action": {
+          "type": "origins:grant_power",
+          "power": "esoterica-origins:raiko/armorless_aura_debuff",
+          "source": "esoterica-origins:raiko/armorless_aura"
+        }
+      }
+    },
+    "interval": 2
+  }
+}
