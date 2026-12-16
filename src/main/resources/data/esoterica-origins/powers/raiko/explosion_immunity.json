@@ -1,0 +1,14 @@
+{
+  "name": "Counter Percussion",
+  "description": "You are completely immune to explosion damage.",
+  "type": "origins:modify_damage_taken",
+  "damage_condition": {
+    "type": "origins:in_tag",
+    "tag": "minecraft:is_explosion"
+  },
+  "modifier": {
+    "name": "Explosion immunity",
+    "operation": "multiply_total",
+    "value": -1
+  }
+}

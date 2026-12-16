@@ -682,6 +682,16 @@ Master of the Elements, capable of casting devastating spells but fragile in phy
 - No Melee Damage: You cannot deal melee damage.
 - Fragile: You have 3 less hearts of health than humans.
 
+## Drum Tsukumogami
+
+Youkai drummer capable of making anything follow a rhythm.
+
+- Rhythm of Battle: Every 4 hits, deal 6 damage to other entities within 8 blocks. Entities with armor take doubled damage.
+- Beat of the Lands: Every 4 blocks dug, gain Haste II for 1 second.
+- Counter Percussion: You are completely immune to explosion damage.
+- Sound Falloff: You deal half as much damage with projectiles to targets that are further than 16 blocks away.
+- Groundbound: You cannot equip an elytra.
+
 ## Hakurei Exterminator
 
 A lazy shrine maiden skilled in exterminating spirits and youkai when needed.
