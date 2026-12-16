@@ -24,7 +24,7 @@
         },
         {
           "type": "origins:change_resource",
-          "resource": "esoterica-origins:raiko/rhythm_of_mining_resource",
+          "resource": "*:*_resource",
           "change": -4
         }
       ]

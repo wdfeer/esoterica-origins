@@ -1,6 +1,78 @@
 {
   "name": "Rhythm of Battle",
   "description": "Every 4 hits, deal 6 damage to other entities within 8 blocks. Entities with armor take doubled damage.",
-  
-  TODO
+  "type": "origins:multiple",
+  "resource": {
+    "type": "origins:resource",
+    "min": 0,
+    "max": 4,
+    "hud_render": {
+      "should_render": true,
+      "sprite_location": "origins:textures/gui/community/huang/resource_bar_02.png",
+      "bar_index": 2
+    },
+    "max_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:play_sound",
+          "sound": "minecraft:entity.generic.explode",
+          "volume": 0.4
+        },
+        {
+          "type": "origins:area_of_effect",
+          "radius": 8,
+          "bientity_condition": {
+            "type": "origins:target_condition",
+            "condition": {
+              "type": "origins:living"
+            }
+          },
+          "bientity_action": {
+            "type": "origins:if_else",
+            "condition": {
+              "type": "origins:target_condition",
+              "condition": {
+                "type": "origins:attribute",
+                "attribute": "minecraft:generic.armor",
+                "comparison": ">",
+                "compare_to": 0
+              }
+            },
+            "if_action": {
+              "type": "origins:damage",
+              "amount": 12,
+              "damage_type": "minecraft:player_explosion"
+            },
+            "else_action": {
+              "type": "origins:damage",
+              "amount": 6,
+              "damage_type": "minecraft:player_explosion"
+            }
+          }
+        },
+        {
+          "type": "origins:change_resource",
+          "resource": "*:*_resource",
+          "change": -4
+        }
+      ]
+    }
+  },
+  "melee": {
+    "type": "origins:self_action_on_hit",
+    "entity_action": {
+      "type": "origins:change_resource",
+      "resource": "*:*_resource",
+      "change": 1
+    }
+  },
+  "ranged": {
+    "type": "origins:modify_projectile_damage",
+    "self_action": {
+      "type": "origins:change_resource",
+      "resource": "*:*_resource",
+      "change": 1
+    }
+  }
 }
