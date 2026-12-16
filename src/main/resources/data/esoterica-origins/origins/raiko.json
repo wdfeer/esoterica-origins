@@ -1,8 +1,9 @@
 {
   "powers": [
-    "esoterica-origins:raiko/armorless_aura",
-    "esoterica-origins:raiko/strength_without_resistance",
-    "origins:fragile"
+    "esoterica-origins:raiko/rhythm_of_battle",
+    "esoterica-origins:raiko/rhythm_of_mining",
+    "esoterica-origins:raiko/explosion_resistance",
+    "esoterica-origins:raiko/explosion_resistance",
   ],
   "icon": "minecraft:barrel",
   "impact": 3,
